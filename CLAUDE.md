@@ -9,6 +9,11 @@ command as `rtk bypass <cmd>` only when its result is unusable: empty when
 output was clearly expected, contradicting its exit code, or garbled.
 <!-- /rtk-instructions -->
 
+## Checks
+
+What CI's validate job runs (it also runs hassfest and the HACS action):
+`pip install -r requirements_test.txt`, then `ruff check . && mypy && pytest --cov`.
+
 ## Agent skills
 
 ### Issue tracker
