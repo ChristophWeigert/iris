@@ -11,8 +11,9 @@ output was clearly expected, contradicting its exit code, or garbled.
 
 ## Checks
 
-What CI's validate job runs (it also runs hassfest and the HACS action):
-`pip install -r requirements_test.txt`, then `ruff check . && mypy && pytest --cov`.
+What the Validate workflow's `tests` job runs (the workflow also runs hassfest and the HACS action):
+`pip install -r requirements_test.txt`, then `ruff check . && mypy && pytest --cov`. `ruff` and `mypy` run anywhere;
+`pytest` needs Linux, macOS, WSL or Docker, because Home Assistant doesn't run on native Windows.
 
 ## Agent skills
 
